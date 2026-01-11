@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog | Aadesh Naik</title>
+  <meta name="description" content="In-depth futuristic tech blog by Aadesh Naik">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- READING PROGRESS BAR -->
+<div id="read-progress"></div>
+
+<!-- BLOG CONTAINER -->
+<article class="blog-container">
+
+  <!-- HEADER -->
+  <header class="blog-hero">
+    <h1 class="blog-headline">How AI Is Changing Software Development</h1>
+
+    <div class="blog-meta">
+      <span>By Aadesh Naik</span>
+      <span>•</span>
+      <span>April 2025</span>
+      <span>•</span>
+      <span>8 min read</span>
+    </div>
+
+    <div class="hero-image">
+      <img src="blog1.jpeg" alt="AI and Coding">
+    </div>
+  </header>
+
+  <!-- BLOG CONTENT -->
+  <section class="blog-content-area">
+
+    <h2>Introduction</h2>
+    <p>
+      Artificial Intelligence is no longer just a research concept. It is now an
+      everyday tool that is reshaping how developers write, debug, and deploy software.
+    </p>
+
+    <h2>1. AI as a Coding Assistant</h2>
+    <p>
+      Modern developers now rely on AI-powered coding assistants to generate code,
+      optimize algorithms, and even identify security flaws in real time.
+    </p>
+
+    <pre><code class="code-block">
+def ai_debugger(code):
+    return "Bug fixed using AI analysis!"
+    </code></pre>
+
+    <h2>2. Automated Testing & Deployment</h2>
+    <p>
+      AI dramatically reduces human effort in testing by simulating thousands of edge
+      cases automatically.
+    </p>
+
+    <h2>3. The Future of Software Engineers</h2>
+    <p>
+      Developers will not be replaced—but augmented by AI-driven productivity tools.
+    </p>
+
+    <blockquote>
+      "The best developers of the future are those who collaborate with AI."
+    </blockquote>
+
+    <h2>Final Thoughts</h2>
+    <p>
+      AI is not taking jobs—it is redefining how software is built. Mastering AI tools
+      today gives developers a massive competitive edge.
+    </p>
+
+  </section>
+
+</article>
+
+<!-- FOOTER NAV -->
+<div class="blog-footer-nav">
+  <a href="index.html#blog">← Back to Blogs</a>
+  <a href="Blog2.html">Next Blog →</a>
+</div>
+
+<script>
+/* READING PROGRESS */
+const bar = document.getElementById("read-progress");
+window.addEventListener("scroll", () => {
+  const h = document.documentElement;
+  const scrolled = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  bar.style.width = scrolled + "%";
+});
+</script>
+
+</body>
+</html>
+<style>
+    /* ================================
+   BLOG POST PAGE
+================================ */
+ body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: black;
+}    
+#read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: linear-gradient(90deg, fuchsia, #0fffc1);
+  z-index: 9999;
+  box-shadow: 0 0 10px fuchsia;
+}
+
+/* MAIN CONTAINER */
+.blog-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 140px 20px 80px;
+  color: white;
+  line-height: 1.8;
+}
+
+/* HERO */
+.blog-hero {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.blog-headline {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 44px;
+  color: fuchsia;
+  text-shadow: 0 0 25px fuchsia;
+  margin-bottom: 20px;
+}
+
+.blog-meta {
+  font-size: 14px;
+  opacity: 0.75;
+  margin-bottom: 30px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid rgba(0,240,255,0.35);
+  box-shadow: 0 0 40px rgba(0,240,255,0.25);
+}
+
+/* BLOG CONTENT */
+.blog-content-area h2 {
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 60px;
+  font-size: 26px;
+  color: fuchsia;
+}
+
+.blog-content-area p {
+  margin-top: 18px;
+  opacity: 0.9;
+  font-size: 16px;
+}
+
+/* CODE BLOCK */
+.code-block {
+  background: black;
+  padding: 20px;
+  margin: 30px 0;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid fuchsia;
+  color: #0fffc1;
+  overflow-x: auto;
+}
+
+/* QUOTE */
+blockquote {
+  margin: 50px 0;
+  padding: 20px 30px;
+  border-left: 4px solid fuchsia;
+  background: rgba(0,240,255,0.08);
+  font-style: italic;
+  color: #0fffc1;
+}
+
+/* FOOTER NAV */
+.blog-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.blog-footer-nav a {
+  color: #00f0ff;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  transition: 0.4s;
+}
+
+.blog-footer-nav a:hover {
+  text-shadow: 0 0 12px #00f0ff;
+}
+
+</style>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog | Aadesh Naik</title>
+  <meta name="description" content="In-depth futuristic tech blog by Aadesh Naik">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="read-progress"></div>
+
+<article class="blog-container">
+
+  <header class="blog-hero">
+    <h1 class="blog-headline">Breaking Into Tech as a Developer</h1>
+    <div class="blog-meta">
+      <span>By Aadesh Naik</span> • <span>June 2025</span> • <span>6 min read</span>
+    </div>
+
+    <div class="hero-image">
+      <img src="blog4.jpg" alt="Tech Career">
+    </div>
+  </header>
+
+  <section class="blog-content-area">
+
+    <h2>The Reality</h2>
+    <p>
+      Breaking into tech is challenging, but consistency beats talent every time.
+    </p>
+
+    <h2>Build Projects</h2>
+    <p>
+      Real-world projects demonstrate skill far better than certificates.
+    </p>
+
+    <blockquote>
+      "Your portfolio speaks louder than your resume."
+    </blockquote>
+
+    <h2>Final Advice</h2>
+    <p>
+      Learn daily, ship projects, and never stop improving.
+    </p>
+
+  </section>
+</article>
+
+<div class="blog-footer-nav">
+  <a href="Blog3.html">← Previous Blog</a>
+  <a href="../index.html#blog">Back to Blogs</a>
+</div>
+
+<script>
+const bar = document.getElementById("read-progress");
+window.addEventListener("scroll", () => {
+  const h = document.documentElement;
+  bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100 + "%";
+});
+</script>
+
+</body>
+</html>
+<style>
+    /* ================================
+   BLOG POST PAGE
+================================ */
+ body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: black;
+}    
+#read-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: linear-gradient(90deg, fuchsia, #0fffc1);
+  z-index: 9999;
+  box-shadow: 0 0 10px fuchsia;
+}
+
+/* MAIN CONTAINER */
+.blog-container {
+  max-width: 900px;
+  margin: auto;
+  padding: 140px 20px 80px;
+  color: white;
+  line-height: 1.8;
+}
+
+/* HERO */
+.blog-hero {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.blog-headline {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 44px;
+  color: fuchsia;
+  text-shadow: 0 0 25px fuchsia;
+  margin-bottom: 20px;
+}
+
+.blog-meta {
+  font-size: 14px;
+  opacity: 0.75;
+  margin-bottom: 30px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 18px;
+  border: 1px solid rgba(0,240,255,0.35);
+  box-shadow: 0 0 40px rgba(0,240,255,0.25);
+}
+
+/* BLOG CONTENT */
+.blog-content-area h2 {
+  font-family: 'Orbitron', sans-serif;
+  margin-top: 60px;
+  font-size: 26px;
+  color: fuchsia;
+}
+
+.blog-content-area p {
+  margin-top: 18px;
+  opacity: 0.9;
+  font-size: 16px;
+}
+
+/* CODE BLOCK */
+.code-block {
+  background: black;
+  padding: 20px;
+  margin: 30px 0;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid fuchsia;
+  color: #0fffc1;
+  overflow-x: auto;
+}
+
+/* QUOTE */
+blockquote {
+  margin: 50px 0;
+  padding: 20px 30px;
+  border-left: 4px solid fuchsia;
+  background: rgba(0,240,255,0.08);
+  font-style: italic;
+  color: #0fffc1;
+}
+
+/* FOOTER NAV */
+.blog-footer-nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.blog-footer-nav a {
+  color: #00f0ff;
+  text-decoration: none;
+  font-family: 'Orbitron', sans-serif;
+  transition: 0.4s;
+}
+
+.blog-footer-nav a:hover {
+  text-shadow: 0 0 12px #00f0ff;
+}
+
+</style>

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Aadesh</title>
+        <meta charset="UTF-8">
+        <meta name="author" content="Aadesh Naik">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+    <body>
+        <!--Add a image to your blogs section in your port folio AI generated that depicts you showing the red and blue pill from the matrix-->
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div id="progress-bar"></div>   
+    <!--Navbar-->
+    <header class="navbar">
+        <div class="logo">Aadesh</div>
+     <div class="nav-left" id="navLinks">
+        <a href="#about-section" class="nav-link">About</a>
+        <a href="#projects-section" class="nav-link">Projects</a>
+        <a href="#media" class="nav-link">Media</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#blog" class="nav-link">Blog</a>
+    </div>
+
+    <div class="nav-right">
+        <a href="https://www.linkedin.com/in/aadesh-naik-701ba7228/">
+            <button class="futuristic-btn">Let’s Connect 🤝</button>
+        </a>
+        <div class="hamburger" id="hamburger">☰</div>
+    </div>
+    </header>
+
+    <div class="marquee-box">
+        <h1 class="led-text">
+            Software Scripter • Fullstack Developer • Data Analyst • Typescript/Javascript • React • Python • C++ • Erwin • AWS • Azure • VScode • Git • CI/CD • Prompt Engneering •
+        </h1>
+    </div>
+        <br>
+        <section id="about-section" class="about-container">
+    <div class="about-text">
+        <h2>About Me</h2>
+
+        <p><strong>Education:</strong> Master's in Information Science (Sep 2022 – May 2024)</p>
+
+        <p><strong>Work Experience:</strong> Fullstack Developer (June 2024 – Dec 2025)</p>
+
+        <p><strong>Soft Skills:</strong> Problem-solving, Collaboration, Critical Thinking, Adaptability</p>
+    </div>
+
+    <div class="about-image">
+        <img src="Gemini gen profile photo.png" alt="Profile">
+    </div>
+    </section>
+    <br>
+<!--Projects Section-->
+<section id="projects-section" class="projects-section">
+    <h2 class="section-title">PROJECTS</h2>
+
+    <div class="projects-grid">
+
+        <!-- PROJECT 1 -->
+        <a href="project1.html" class="project-card">
+            <img src="Project1.png" alt="Bug-Tracking System">
+            
+            <div class="project-info">
+                <h3>Bug-Tracking System</h3>
+                <ul>
+                    <li>Built with FastAPI, PostgreSQL & Streamlit</li>
+                    <li>Built for smooth & structured bug tracking</li>
+                </ul>
+            </div>
+        </a>
+
+        <!-- PROJECT 2 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a> -->
+
+        <!-- PROJECT 3 
+        <a href="project-etl.html" class="project-card">
+            <img src="project3.png" alt="ETL Pipeline">
+
+            <div class="project-info">
+                <h3>ETL Automation System</h3>
+                <ul>
+                    <li>Python + Airflow</li>
+                    <li>AWS S3 + Redshift</li>
+                </ul>
+            </div>
+        </a> -->
+
+        <!-- PROJECT 4 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a> -->
+        <!-- PROJECT 5 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a> -->
+        <!-- PROJECT 6 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a>  -->
+        <!-- PROJECT 7 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a>  -->
+        <!-- PROJECT 8 
+        <a href="project-dashboard.html" class="project-card">
+            <img src="project2.png" alt="Analytics Dashboard">
+
+            <div class="project-info">
+                <h3>Real-Time Data Dashboard</h3>
+                <ul>
+                    <li>React + Chart.js</li>
+                    <li>Live Kafka Streaming</li>
+                </ul>
+            </div>
+        </a>  -->     
+    </div>
+</section>
+<script>
+/* 3D TILT EFFECT */
+document.querySelectorAll(".project-card").forEach(card => {
+    card.addEventListener("mousemove", e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+
+        const rotateX = (centerY - y) / 12;
+        const rotateY = (x - centerX) / 12;
+
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+    });
+
+    card.addEventListener("mouseleave", () => {
+        card.style.transform = "rotateX(0deg) rotateY(0deg) scale(1)";
+    });
+});
+
+/* SCROLL REVEAL */
+const cards = document.querySelectorAll(".project-card");
+
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("reveal");
+        }
+    });
+}, { threshold: 0.2 });
+
+cards.forEach(card => revealObserver.observe(card));
+</script>
+
+<!--Ai hologram intro for digital presence-->
+<div class="ai-hologram">
+    <div class="holo-ring"></div>
+    <img src="Working Locked In GIF by ChesterAbstract.gif" alt="AI Avatar" class="holo-avatar">
+    <p class="holo-text">Initializing Digital Presence...</p>
+</div>
+
+<!-- ✅ MEDIA SECTION -->
+<section id="media" class="media-section">
+    <h2 class="media-title">My Digital Presence</h2>
+
+    <div class="media-grid">
+
+        <a href="https://github.com/aadesh42" target="_blank" class="media-card" data-platform="github">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
+            <h3>GitHub</h3>
+        </a>
+
+        <a href="https://www.linkedin.com/in/aadesh-naik-701ba7228//" target="_blank" class="media-card" data-platform="linkedin">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg">
+            <h3>LinkedIn</h3>
+        </a>
+
+        <a href="https://www.kaggle.com/aadesh42" target="_blank" class="media-card" data-platform="kaggle">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg">
+            <h3>Kaggle</h3>
+        </a>
+
+        <a href="https://leetcode.com/u/Aadesh20/" target="_blank" class="media-card" data-platform="leetcode">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png">
+            <h3>LeetCode</h3>
+        </a>
+
+        <!--<a href="https://www.instagram.com/" target="_blank" class="media-card" data-platform="instagram">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png">
+            <h3>Instagram</h3>
+        </a> -->
+
+        <!--<a href="https://www.youtube.com/" target="_blank" class="media-card" data-platform="youtube">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg">
+            <h3>YouTube</h3>
+        </a> -->
+
+        <a href="https://www.codechef.com/users/fast_plant_91" target="_blank" class="media-card" data-platform="codechef">
+            <img src="https://avatars.githubusercontent.com/u/28261058?s=200&v=4" alt="CodeChef">
+            <h3>CodeChef</h3>
+        </a>
+
+    </div>
+</section>
+
+
+<!-- ✅ REVIEWS SECTION -->
+<section id="reviews" class="review-section">
+    <h2 class="review-title">What People Say</h2>
+
+    <div class="review-slider">
+
+        <div class="review-card">
+            <p class="review-text">
+                “Aadesh is a highly skilled developer with deep problem-solving ability.
+                His full-stack knowledge is absolutely impressive.”
+            </p>
+            <div class="review-user">
+                <img src="viral parikh.jpg">
+                <div>
+                    <h4>Viral Parikh</h4>
+                    <span>Sr. Manufacturing Engineer, Research and Development Engineer - Photovoltaics</span>
+                </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+        </div>
+
+        <!--<div class="review-card">
+            <p class="review-text">
+                “Extremely reliable, fast learner, and very innovative with UI/UX.
+                His futuristic designs stand out.”
+            </p>
+            <div class="review-user">
+                <img src="https://i.pravatar.cc/100?img=25">
+                <div>
+                    <h4>Ananya Sharma</h4>
+                    <span>Product Manager</span>
+                </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+        </div>
+
+        <div class="review-card">
+            <p class="review-text">
+                “Outstanding analytical mindset. His data engineering and backend skills
+                are production-grade.”
+            </p>
+            <div class="review-user">
+                <img src="https://i.pravatar.cc/100?img=42">
+                <div>
+                    <h4>David Carter</h4>
+                    <span>Data Architect</span>
+                </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+
+        </div>
+                <div class="review-card">
+            <p class="review-text">
+                “Outstanding analytical mindset. His data engineering and backend skills
+                are production-grade.”
+            </p>
+            <div class="review-user">
+                <img src="https://i.pravatar.cc/100?img=42">
+                <div>
+                    <h4>David Carter</h4>
+                    <span>Data Architect</span>
+                </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+
+        </div>
+                <div class="review-card">
+            <p class="review-text">
+                “Outstanding analytical mindset. His data engineering and backend skills
+                are production-grade.”
+            </p>
+            <div class="review-user">
+                <img src="https://i.pravatar.cc/100?img=42">
+                <div>
+                    <h4>David Carter</h4>
+                    <span>Data Architect</span>
+                </div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+        </div> -->
+
+    </div>
+</section>
+<script>
+const slider = document.querySelector(".review-slider");
+
+let scrollAmount = 0;
+
+setInterval(() => {
+    if(slider) {
+        scrollAmount += 360;
+        if(scrollAmount >= slider.scrollWidth - slider.clientWidth) {
+            scrollAmount = 0;
+        }
+        slider.scrollTo({
+            left: scrollAmount,
+            behavior: "smooth"
+        });
+    }
+}, 3500);
+</script>
+
+
+<!-- ✅ BLOG SECTION -->
+
+<section id="blog" class="blog-section">
+    <h2 class="blog-title">My Blogs</h2>
+
+    <div class="blog-grid">
+
+        <!-- BLOG CARD 1 -->
+        <a href="Blog1.html" class="blog-card">
+            <img src="Blog1 AI in swe.png" alt="Blog 1">
+            <div class="blog-content">
+                <h3>How AI Is Changing Software Development</h3>
+                <p>Exploring how AI is transforming coding, debugging, and system design.</p>
+                <span class="blog-tags">AI • Future • Development</span>
+            </div>
+        </a>
+
+        <!-- BLOG CARD 2 -->
+        <a href="Blog2.html" class="blog-card">
+            <img src="blog2.avif" alt="Blog 2">
+            <div class="blog-content">
+                <h3>Data Analytics in the Real World</h3>
+                <p>How data pipelines power real-time business decisions.</p>
+                <span class="blog-tags">Data • Analytics • SQL</span>
+            </div>
+        </a>
+
+        <!-- BLOG CARD 3 -->
+        <a href="Blog3.html" class="blog-card">
+            <img src="blog3.jpg" alt="Blog 3">
+            <div class="blog-content">
+                <h3>System Design Fundamentals</h3>
+                <p>System design focuses on building scalable, reliable, and maintainable systems.</p>
+                <span class="blog-tags">Load balancing • Systems • databases</span>
+            </div>
+        </a>
+
+        <!-- BLOG CARD 4 -->
+        <a href="Blog4.html" class="blog-card">
+            <img src="blog4.jpg" alt="Blog 4">
+            <div class="blog-content">
+                <h3>Cracking Tech Interviews in 2026</h3>
+                <p>DSA, system design, resumes, and mindset for top tech roles.</p>
+                <span class="blog-tags">Career • DSA • Interviews</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+<script>
+const blogCards = document.querySelectorAll(".blog-card");
+
+const blogObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("reveal");
+            blogObserver.unobserve(entry.target);
+        }
+    });
+}, { threshold: 0.2 });
+
+blogCards.forEach(card => blogObserver.observe(card));
+</script>
+
+
+    </section>
+
+    </body>
+</html>
